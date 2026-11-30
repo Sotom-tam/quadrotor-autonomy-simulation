@@ -1,1 +1,13 @@
+# VS Code
 .vscode/
+
+# Virtual Environment (Never push venv to GitHub!)
+venv/
+
+# Jupyter Notebook temporary auto-saves
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python compiled bytecode cache
+__pycache__/
+*.py[cod]
