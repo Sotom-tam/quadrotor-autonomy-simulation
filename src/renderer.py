@@ -117,6 +117,7 @@ def render(
     waypoints_xy: Optional[Sequence[Tuple[float, float]]] = None,
     path_cfg: Optional[PathFollowerConfig] = None,
     route_label: str = "Muri Okunola -> Civic Towers",
+    top_down: Optional[bool] = None,
     kp: Optional[float] = None,
     ki: Optional[float] = None,
     kd: Optional[float] = None,
@@ -190,6 +191,8 @@ def render(
     if not animate:
         return logs if return_logs else None
 
+    use_top_down = bool(resolved_waypoints) if top_down is None else bool(top_down)
+
     indices = _compute_indices(len(logs["t"]), stride=stride, max_frames=max_frames)
     fig, ax, update_drone = create_drone_layer(
         p=p,
@@ -197,6 +200,7 @@ def render(
         indices=indices,
         z_max_hint=target_h + 0.5,
         waypoints_xy=resolved_waypoints,
+        top_down=use_top_down,
     )
 
     wind_artists = []

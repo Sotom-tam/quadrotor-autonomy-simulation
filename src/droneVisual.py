@@ -111,6 +111,7 @@ def create_drone_layer(
     indices: List[int],
     z_max_hint: Optional[float] = None,
     waypoints_xy: Optional[Sequence[Tuple[float, float]]] = None,
+    top_down: bool = False,
 ) -> Tuple[plt.Figure, Axes3D, Callable[[int, int, str], List]]:
     """
     Create the 3D scene and X-frame drone artists.
@@ -139,12 +140,15 @@ def create_drone_layer(
     gx, gy = np.meshgrid(np.linspace(x_lo, x_hi, 5), np.linspace(y_lo, y_hi, 5))
     ax.plot_surface(gx, gy, np.zeros_like(gx), alpha=0.10, color="#9ec9a0")
 
-    # Planned route overlay (if waypoints are provided)
+    # Planned route overlay + start/end markers (if waypoints are provided)
     if waypoints_xy and len(waypoints_xy) >= 2:
         wxs = [pt[0] for pt in waypoints_xy]
         wys = [pt[1] for pt in waypoints_xy]
-        wzs = [logs["target_z"][-1] if logs.get("target_z") else DEFAULT_HOVER_HEIGHT_M] * len(waypoints_xy)
+        route_z = logs["target_z"][-1] if logs.get("target_z") else DEFAULT_HOVER_HEIGHT_M
+        wzs = [route_z] * len(waypoints_xy)
         ax.plot(wxs, wys, wzs, ls="--", lw=1.8, color="#e76f51", alpha=0.85, label="Planned Route")
+        ax.scatter([wxs[0]], [wys[0]], [route_z], c="#264653", s=45, label="Start")
+        ax.scatter([wxs[-1]], [wys[-1]], [route_z], c="#e9c46a", edgecolors="black", s=65, label="Goal")
 
     # Flown trajectory trail updated each frame
     trail_line, = ax.plot([], [], [], lw=2.2, color="#2a9d8f", alpha=0.9)
@@ -168,6 +172,10 @@ def create_drone_layer(
     ax.set_ylabel("Y (m)")
     ax.set_zlabel("Altitude Z (m)")
     ax.set_title("DJI F450 Quadcopter")
+
+    if top_down:
+        ax.view_init(elev=90, azim=-90)
+        ax.set_zticks([])
 
     x_log = logs.get("x")
     y_log = logs.get("y")
