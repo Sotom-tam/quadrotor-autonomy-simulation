@@ -1,0 +1,204 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "start",
+        "title": "start",
+        "location": "Muri Okunola Park (VI)",
+        "type": "waypoint",
+        "sequence": 0,
+        "marker-color": "#008000",
+        "marker-size": "large",
+        "marker-symbol": "star"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.4245, 6.4310]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "WP1: Adeyemo Alakija Turn",
+        "title": "WP1: Adeyemo Alakija Turn",
+        "type": "waypoint",
+        "sequence": 1,
+        "marker-color": "#0066ff",
+        "marker-size": "small",
+        "marker-symbol": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.4258, 6.4332]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "WP2: Idejo Corridor Pass",
+        "title": "WP2: Idejo Corridor Pass",
+        "type": "waypoint",
+        "sequence": 2,
+        "marker-color": "#0066ff",
+        "marker-size": "small",
+        "marker-symbol": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.4285, 6.4348]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "WP3: Ozumba Mbadiwe Approach",
+        "title": "WP3: Ozumba Mbadiwe Approach",
+        "type": "waypoint",
+        "sequence": 3,
+        "marker-color": "#0066ff",
+        "marker-size": "small",
+        "marker-symbol": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.4318, 6.4358]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "end",
+        "title": "end",
+        "location": "Civic Centre Waterfront (VI)",
+        "type": "waypoint",
+        "sequence": 4,
+        "marker-color": "#008000",
+        "marker-size": "large",
+        "marker-symbol": "star"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.4335, 6.4368]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Drone Flight Path (~1.1 km)",
+        "title": "Drone Flight Path (~1.1 km)",
+        "type": "route",
+        "stroke": "#0066ff",
+        "stroke-width": 4,
+        "stroke-opacity": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [3.4245, 6.4310],
+          [3.4258, 6.4332],
+          [3.4285, 6.4348],
+          [3.4318, 6.4358],
+          [3.4335, 6.4368]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "OBSTACLE: Akin Adesola High-Rise Towers",
+        "title": "OBSTACLE: Akin Adesola High-Rise Towers",
+        "type": "obstacle",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4225, 6.4345],
+            [3.4250, 6.4345],
+            [3.4250, 6.4322],
+            [3.4225, 6.4322],
+            [3.4225, 6.4345]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "OBSTACLE: Kofo Abayomi Telecom Masts & Commercial Block",
+        "title": "OBSTACLE: Kofo Abayomi Telecom Masts & Commercial Block",
+        "type": "obstacle",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4272, 6.4338],
+            [3.4302, 6.4338],
+            [3.4302, 6.4318],
+            [3.4272, 6.4318],
+            [3.4272, 6.4338]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "OBSTACLE: Civic Tower / Ozumba High-Rise Zone",
+        "title": "OBSTACLE: Civic Tower / Ozumba High-Rise Zone",
+        "type": "obstacle",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4295, 6.4372],
+            [3.4315, 6.4372],
+            [3.4315, 6.4355],
+            [3.4295, 6.4355],
+            [3.4295, 6.4372]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NO-FLY: Falomo Bridge / Five Cowrie Creek Restricted Approach",
+        "title": "NO-FLY: Falomo Bridge / Five Cowrie Creek Restricted Approach",
+        "type": "no_fly_zone",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4255, 6.4385],
+            [3.4290, 6.4385],
+            [3.4290, 6.4368],
+            [3.4255, 6.4368],
+            [3.4255, 6.4385]
+          ]
+        ]
+      }
+    }
+  ]
+}

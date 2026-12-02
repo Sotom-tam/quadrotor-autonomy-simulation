@@ -40,8 +40,8 @@ def default_gains() -> ControllerGains:
     """
     return ControllerGains(
         altitude=PIDGains(kp=6.0, ki=1.0, kd=3.5),
-        roll=PIDGains(kp=4.0, ki=0.2, kd=0.5),
-        pitch=PIDGains(kp=4.0, ki=0.2, kd=0.5),
+        roll=PIDGains(kp=100.0, ki=0.2, kd=16),
+        pitch=PIDGains(kp=100.0, ki=0.2, kd=16),
         yaw=PIDGains(kp=2.0, ki=0.1, kd=0.2),
     )
 

@@ -11,3 +11,4 @@ venv/
 # Python compiled bytecode cache
 __pycache__/
 *.py[cod]
+01_stabilization_and_wind.ipynb.ipynb 

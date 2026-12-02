@@ -1,0 +1,292 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "START: National Stadium, Surulere",
+        "marker-color": "#008000",
+        "marker-size": "large",
+        "marker-symbol": "star"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.36496, 6.49715]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "END: Horizon II Estate, Lekki",
+        "marker-color": "#008000",
+        "marker-size": "large",
+        "marker-symbol": "star"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [3.4892, 6.4282]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Flight Path (Avoiding Obstacles)",
+        "stroke": "#0066ff",
+        "stroke-width": 4,
+        "stroke-opacity": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [3.36496, 6.49715],
+          [3.3980, 6.4720],
+          [3.4280, 6.4620],
+          [3.4580, 6.4520],
+          [3.4892, 6.4282]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "NO-FLY: Murtala Muhammed Airport (MMIA) Zone",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.2900, 6.6150],
+            [3.3550, 6.6150],
+            [3.3550, 6.5450],
+            [3.2900, 6.5450],
+            [3.2900, 6.6150]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "NO-FLY: Ikeja Military Cantonment",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3560, 6.5880],
+            [3.3750, 6.5880],
+            [3.3750, 6.5680],
+            [3.3560, 6.5680],
+            [3.3560, 6.5880]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "NO-FLY: Naval Base / Apapa Port Security Zone",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3550, 6.4550],
+            [3.3820, 6.4550],
+            [3.3820, 6.4350],
+            [3.3550, 6.4350],
+            [3.3550, 6.4550]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "NO-FLY: State House Marina",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.45
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3980, 6.4470],
+            [3.4065, 6.4470],
+            [3.4065, 6.4415],
+            [3.3980, 6.4415],
+            [3.3980, 6.4470]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "NO-FLY: Dodan Barracks / Obalende",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4070, 6.4530],
+            [3.4170, 6.4530],
+            [3.4170, 6.4450],
+            [3.4070, 6.4450],
+            [3.4070, 6.4530]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "NO-FLY: Bonny Camp Military Base (VI)",
+        "stroke": "#ff0000",
+        "stroke-width": 2,
+        "fill": "#ff0000",
+        "fill-opacity": 0.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4020, 6.4360],
+            [3.4140, 6.4360],
+            [3.4140, 6.4260],
+            [3.4020, 6.4260],
+            [3.4020, 6.4360]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "OBSTACLE: Marina / NECOM House Skyscrapers",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.3850, 6.4580],
+            [3.4010, 6.4580],
+            [3.4010, 6.4475],
+            [3.3850, 6.4475],
+            [3.3850, 6.4580]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "OBSTACLE: Ikoyi Luxury Towers (Bourdillon / Gerrard Rd)",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4320, 6.4560],
+            [3.4450, 6.4560],
+            [3.4450, 6.4450],
+            [3.4320, 6.4450],
+            [3.4320, 6.4560]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "OBSTACLE: VI Commercial Skyscrapers (Adeola Odeku / Akin Adesola)",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4180, 6.4360],
+            [3.4350, 6.4360],
+            [3.4350, 6.4220],
+            [3.4180, 6.4220],
+            [3.4180, 6.4360]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "OBSTACLE: Eko Atlantic High-Rise Towers",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4050, 6.4190],
+            [3.4350, 6.4190],
+            [3.4350, 6.4080],
+            [3.4050, 6.4080],
+            [3.4050, 6.4190]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "OBSTACLE: Lekki Phase 1 / Admiralty Corridor",
+        "stroke": "#ff6600",
+        "stroke-width": 2,
+        "fill": "#ff6600",
+        "fill-opacity": 0.35
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [3.4620, 6.4460],
+            [3.4760, 6.4460],
+            [3.4760, 6.4350],
+            [3.4620, 6.4350],
+            [3.4620, 6.4460]
+          ]
+        ]
+      }
+    }
+  ]
+}
